@@ -1,0 +1,20 @@
+version: 0.2
+
+phases:
+  install:
+    commands:
+      - echo Installing dependencies
+
+  build:
+    commands:
+      - echo Build Started
+      - python3 app.py
+
+  post_build:
+    commands:
+      - echo Running Tests
+      - python3 test.py
+
+artifacts:
+  files:
+    - '**/*'
